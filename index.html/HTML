@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Venta de aguacates</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins', sans-serif;
+background:linear-gradient(135deg,#cfe9c9,#f5f8ee);
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:40px;
+}
+
+/* TITULO PRINCIPAL */
+
+h1{
+font-family:'Montserrat', sans-serif;
+font-size:46px;
+color:#1b5e20;
+text-align:center;
+margin-bottom:5px;
+}
+
+.subtitulo{
+text-align:center;
+color:#6d4c41;
+margin-bottom:35px;
+}
+
+/* TARJETA */
+
+.tarjeta{
+
+background:white;
+width:420px;
+border-radius:18px;
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+padding:30px;
+
+}
+
+/* SECCION SABIAS QUE */
+
+.seccion{
+
+background:#f4f8ee;
+padding:18px;
+border-radius:10px;
+margin-bottom:25px;
+
+}
+
+.titulo-seccion{
+
+font-family:'Montserrat', sans-serif;
+font-size:22px;
+color:#1b5e20;
+text-align:center;
+margin-bottom:10px;
+
+}
+
+/* BARRA COMO COMPRAR */
+
+.barra{
+
+background:#c8a97e;
+color:white;
+font-family:'Montserrat', sans-serif;
+font-size:22px;
+text-align:center;
+padding:12px;
+border-radius:8px;
+margin-bottom:20px;
+
+}
+
+/* PRECIO */
+
+.precio{
+
+font-size:26px;
+font-weight:600;
+text-align:center;
+color:#2e7d32;
+margin-bottom:25px;
+
+}
+
+/* ITEMS */
+
+.item{
+
+margin-bottom:18px;
+line-height:1.6;
+
+}
+
+/* BOTON */
+
+.boton{
+
+margin-top:10px;
+background:#2e7d32;
+color:white;
+border:none;
+padding:14px;
+width:100%;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.boton:hover{
+
+background:#1b5e20;
+
+}
+
+/* NUMERO */
+
+.numero{
+
+margin-top:25px;
+font-family:'Montserrat', sans-serif;
+font-size:22px;
+text-align:center;
+color:#6d4c41;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Venta de aguacates</h1>
+<p class="subtitulo">Calidad directa desde el productor</p>
+
+<div class="tarjeta">
+
+<div class="seccion">
+
+<div class="titulo-seccion">¿Sabías que?</div>
+
+<p>
+El aguacate contiene más potasio que el plátano y sus grasas
+monoinsaturadas ayudan a cuidar el corazón. También aporta
+vitamina E, fibra y antioxidantes beneficiosos para la piel
+y la vista.
+</p>
+
+</div>
+
+<div class="barra">¿Cómo comprar?</div>
+
+<div class="precio">
+$60 por kilo
+</div>
+
+<div class="item">
+Recoge en persona<br>
+Edificio 5B<br>
+Horario: 4:00 pm a 6:00 pm
+</div>
+
+<div class="item">
+Envío a domicilio disponible con costo extra dependiendo de la zona
+</div>
+
+<button class="boton" onclick="whatsapp()">
+Comprar por WhatsApp
+</button>
+
+<div class="numero">
++52 55 8570 0966
+</div>
+
+</div>
+
+<script>
+
+function whatsapp(){
+window.open("https://wa.me/525585700966?text=Hola%2C%20quiero%20comprar%20aguacates","_blank");
+}
+
+</script>
+
+</body>
+
+</html>

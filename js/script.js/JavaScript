@@ -1,0 +1,3 @@
+function whatsapp(){
+window.open("https://wa.me/525585700966?text=Hola%2C%20quiero%20comprar%20aguacates","_blank");
+}

@@ -1,0 +1,13 @@
+body{
+font-family:Arial;
+background:#c8e6c9;
+}
+
+.tarjeta{
+background:white;
+padding:30px;
+width:400px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+margin:auto;
+}
